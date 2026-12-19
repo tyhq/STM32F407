@@ -1,0 +1,28 @@
+# 开发工具安装包和芯片包留在本地，不上传到 GitHub
+/资料/06_开发工具/
+
+# 编译生成物
+Objects/
+Listings/
+Debug/
+Release/
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.log
+*.d
+
+# Keil、IAR 等工具产生的用户状态文件
+*.uvguix.*
+*.uvoptx
+!/资料/**/*.uvoptx
+*.dep
+*.bak
+*.crf
+*.htm
+
+# 系统文件
+Thumbs.db
+Desktop.ini
